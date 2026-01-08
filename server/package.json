@@ -1,0 +1,26 @@
+{
+  "name": "rtsp-media-server",
+  "version": "1.0.0",
+  "description": "RTSP to HLS conversion server for React Native app",
+  "main": "media-server.js",
+  "scripts": {
+    "start": "node media-server.js",
+    "dev": "nodemon media-server.js"
+  },
+  "keywords": [
+    "rtsp",
+    "hls",
+    "streaming",
+    "media-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-media-server": "^2.6.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
