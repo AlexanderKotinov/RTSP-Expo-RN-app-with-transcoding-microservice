@@ -175,10 +175,3 @@ MIT
 ## 🤝 Contributing
 
 Feel free to submit issues and pull requests!
-
-## 📞 Support
-
-For issues related to RTSP streaming, consider:
-- Checking camera documentation
-- Testing with VLC Media Player first
-- Consulting with network administrator
